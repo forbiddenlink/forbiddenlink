@@ -6,7 +6,7 @@ Full-stack engineer working in Next.js, React, and TypeScript, plus Dynamics 365
 
 ## What I do now
 
-- **Director of Software Engineering (contract), Cyber Ready Clinic.** A security-readiness platform for a cybersecurity nonprofit, built on Dynamics 365, Power Platform, and Dataverse, plus a Next.js lead-gen app.
+- **Director of Software Engineering (contract), Cyber Ready Clinic.** Sole developer of the platform that runs a cybersecurity nonprofit: a Next.js and Postgres operations system behind Microsoft SSO, which grew out of a Dynamics 365 / Power Platform build that is still its CRM.
 - **Software Engineering Intern, Rocket Park.** I work on [Rocket Vitals](https://rocketvitals.com), alongside Craft CMS (PHP/Twig) client sites.
 - Side projects in TypeScript, listed below.
 
@@ -19,6 +19,7 @@ Full-stack engineer working in Next.js, React, and TypeScript, plus Dynamics 365
 
 | Project | What it is | Link |
 |---|---|---|
+| Every Jot | Public Bible study site with 12,000+ study pages, cross-references, and reading notes. | [everyjot.org](https://everyjot.org) |
 | Testimoniq | Customer proof on your website. | [testimoniq.com](https://testimoniq.com) |
 | Personaudit | Accessibility scanner that crawls your app and runs axe-core at every state. | [personaudit.com](https://personaudit.com) · [repo](https://github.com/forbiddenlink/multipersonas) |
 | [Trace](https://github.com/forbiddenlink/trace) | Turns a UI screenshot into an editable React component, scored for accessibility. | [demo](https://trace-seven-ashen.vercel.app) |
