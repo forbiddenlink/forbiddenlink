@@ -21,12 +21,17 @@ Full-stack engineer working in Next.js, React, and TypeScript, plus Dynamics 365
 |---|---|---|
 | Every Jot | Public Bible study site with 12,000+ study pages, cross-references, and reading notes. | [everyjot.org](https://everyjot.org) |
 | Testimoniq | Customer proof on your website. | [testimoniq.com](https://testimoniq.com) |
-| Personaudit | Accessibility scanner that crawls your app and runs axe-core at every state. | [personaudit.com](https://personaudit.com) · [repo](https://github.com/forbiddenlink/multipersonas) |
+| Personaudit | Sends AI personas through your website and shows where each one gets stuck, with a free axe-core grade. | [personaudit.com](https://personaudit.com) · [repo](https://github.com/forbiddenlink/multipersonas) |
+| [Design Spine](https://github.com/forbiddenlink/design-spine) | CLI that screenshots every route and state of a Next.js app so you can approve each screen. | [npm: design-spine](https://www.npmjs.com/package/design-spine) |
 | [Trace](https://github.com/forbiddenlink/trace) | Turns a UI screenshot into an editable React component, scored for accessibility. | [demo](https://trace-seven-ashen.vercel.app) |
 | [TimeSlipSearch](https://github.com/forbiddenlink/time-slip-search) | Type a date or a phrase like "summer of 69" and get the #1 song, top movies, prices, and news from that day. | [timeslipsearch.vercel.app](https://timeslipsearch.vercel.app) |
 | [Ally](https://github.com/forbiddenlink/ally) | Accessibility CLI that scans, explains, and fixes WCAG issues. | [npm: ally-a11y](https://www.npmjs.com/package/ally-a11y) |
 | [Specter](https://github.com/forbiddenlink/specter) | CLI with an MCP server that reports on a codebase's health and history. | [npm: @purplegumdropz/specter](https://www.npmjs.com/package/@purplegumdropz/specter) |
 | [Portfolio](https://github.com/forbiddenlink/elizabethannstein) | My site, with case studies. | [elizabethannstein.com](https://elizabethannstein.com) |
+
+## Contribute
+
+Bug reports, questions and pull requests are welcome. [Mythos](https://github.com/forbiddenlink/mythos/labels/good%20first%20issue) has issues set aside for first-time contributors, and most repositories have a Discussions tab for questions.
 
 ## Stack
 
